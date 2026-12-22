@@ -8,8 +8,8 @@
 class Restage < Formula
   desc "Restore a declared layout of apps and windows in one step"
   homepage "https://github.com/chakki-the-potato/restage"
-  url "https://github.com/chakki-the-potato/restage/archive/refs/tags/v0.0.3.tar.gz"
-  sha256 "aa21b822b009b4d4e0379c777be10da4fdcc2d640d187b0003030333712fc86c"
+  url "https://github.com/chakki-the-potato/restage/archive/refs/tags/v0.1.6.tar.gz"
+  sha256 "b97554834dfda0deded63605a39b3685ff12a9904dfd38198ef1304015801dc4"
   license "MIT"
   head "https://github.com/chakki-the-potato/restage.git", branch: "main"
 
